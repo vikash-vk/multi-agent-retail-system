@@ -1,0 +1,25 @@
+RetailMart Warranty Policy
+
+Warranty Duration:
+Warranty duration varies by product. The applicable warranty period must be obtained from the product record. The warranty begins on the original purchase date.
+
+Warranty Coverage:
+Warranty covers manufacturing defects, electrical failures and hardware malfunctions occurring during normal usage.
+
+Warranty Exclusions:
+Warranty does not cover accidental damage, liquid damage, unauthorized repairs, misuse or normal wear and tear.
+
+Warranty Claims:
+Customers must provide a valid order ID and identify the defective product. The product must have an active warranty at the time of the claim.
+
+Expired Return Period:
+Customers whose return or replacement period has expired may still request warranty service if their product remains under warranty.
+
+Warranty Service:
+Eligible products may be repaired or replaced depending on the nature of the defect and the manufacturer's assessment.
+
+Non-Warranty Products:
+Products with a warranty duration of zero months do not include warranty coverage.
+
+Expired Warranty:
+Products outside their warranty period are not eligible for free warranty service.

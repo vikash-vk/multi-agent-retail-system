@@ -1,0 +1,22 @@
+RetailMart Return Policy
+
+General Return Conditions:
+Customers must provide a valid order ID to initiate a return. Only delivered orders are eligible for returns. Products must be returned with their original packaging and included accessories where applicable.
+
+Electronics:
+Electronic products can be returned within 15 days of purchase if they are defective, damaged or incorrect. Returns due to a change of mind are not permitted.
+
+Home Appliances:
+Home appliances can be returned within 15 days of purchase if they are defective, damaged or not functioning correctly.
+
+Clothing:
+Clothing and footwear can be returned within 30 days of purchase, provided they are unused and have their original tags attached. Incorrect size and change of mind are acceptable reasons.
+
+Groceries:
+Grocery products can only be returned within 3 days of purchase if they are damaged, expired or incorrect.
+
+Personal Care:
+Personal care products can be returned within 7 days of purchase only if they are defective, damaged or incorrect. Non-defective opened personal care products cannot be returned.
+
+Existing Returns:
+A new return request cannot be initiated for quantities already covered by a pending, approved or completed return request.

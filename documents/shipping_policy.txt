@@ -1,0 +1,19 @@
+RetailMart Shipping Policy
+
+Standard Delivery:
+Regular members receive standard delivery within 4 to 6 business days from order confirmation.
+
+Premium Delivery:
+Premium members receive priority delivery within 2 to 3 business days from order confirmation.
+
+Shipping Charges:
+Regular members receive free shipping on orders worth 999 rupees or more. Orders below 999 rupees incur a shipping charge of 49 rupees. Premium members receive free shipping on all orders.
+
+Order Status:
+Processing means the order is being prepared for dispatch. Shipped means the order has been dispatched and is in transit. Delivered means the customer has received the order. Cancelled means the order will not be delivered.
+
+Order Cancellation:
+Orders may be cancelled while they are in Processing status. Shipped and delivered orders cannot be cancelled through the standard cancellation process.
+
+Delivery Delays:
+Delivery may be delayed due to logistics issues, public holidays or unexpected operational circumstances.

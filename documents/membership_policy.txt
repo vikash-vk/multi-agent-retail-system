@@ -1,0 +1,19 @@
+RetailMart Membership Policy
+
+Regular Membership:
+Regular membership is available to all registered customers without a membership fee.
+
+Regular Membership Benefits:
+Regular members receive standard delivery within 4 to 6 business days, free shipping on orders worth 999 rupees or more and standard refund processing within 5 to 7 business days.
+
+Premium Membership:
+Premium membership costs 999 rupees per year and provides additional customer benefits.
+
+Premium Membership Benefits:
+Premium members receive free shipping on all orders, priority delivery within 2 to 3 business days, faster refund processing within 2 to 3 business days, priority customer support and early access to selected promotional sales.
+
+Membership Restrictions:
+Premium membership does not override category-specific return eligibility, replacement conditions or product warranty restrictions.
+
+Membership Verification:
+A customer's membership type must be verified using their customer record before membership-specific benefits are applied.
